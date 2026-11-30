@@ -375,6 +375,7 @@ You can find the tools you need by browsing the appropriate category or by searc
 
 `Alternatives to: Remote Desktop, ...`
 
+- [ALink RDP](https://alinkgram.com/rdp/) — Portable Windows 10/11 x64 client for organizing Remote Desktop (RDP) connections in tabs. 💻🪟
 - [RealVNC](https://www.realvnc.com/) — Cross-platform remote desktop tool. 💻🐧🪟🍎
 - [Remmina](https://remmina.org/) — Multi-protocol remote desktop client. 🧠💻🐧
 - [RustDesk](https://rustdesk.com/) — Secure, self-hosted remote desktop software. 🧠🔒🏠💻🪟🍎🍏📱🐧
