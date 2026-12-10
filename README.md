@@ -104,6 +104,7 @@ You can find the tools you need by browsing the appropriate category or by searc
 
 `Alternatives to: Dall-E, ...`
 
+- [Banana Pro AI](https://bananaproai.app/ai-image-humanizer) — Browser-based AI photo editing and restoration tools (portrait humanizer, photo colorizer, scribble remover, and uncrop). 🧠💻
 - [Fooocus](https://github.com/lllyasviel/Fooocus) — Focus on prompting and generating. 🧠💻🪟🍎🐧
 - [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) — Stable Diffusion web UI. 🧠💻🪟🍎🐧
 - [Stable Diffusion](https://stabledifffusion.com/) — High-quality text-to-image model that turns your ideas into vivid, realistic visuals. 🌐
